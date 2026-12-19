@@ -1,0 +1,12 @@
+{
+  "name": "crm",
+  "category": "business-application",
+  "status": "in progress",
+  "summary": "Contacts, pipelines, activities, tasks and follow-ups.",
+  "requires": {
+    "framework": "next",
+    "cms": "payload",
+    "database": "postgresql",
+    "auth": "better-auth"
+  }
+}

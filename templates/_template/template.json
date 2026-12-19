@@ -1,0 +1,12 @@
+{
+  "name": "",
+  "category": "business-application",
+  "status": "planned",
+  "summary": "",
+  "requires": {
+    "framework": "next",
+    "cms": "payload",
+    "database": "postgresql",
+    "auth": "better-auth"
+  }
+}

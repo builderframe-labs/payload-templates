@@ -1,0 +1,31 @@
+{
+  "name": "create-payload-template",
+  "version": "0.0.1",
+  "description": "CLI that installs production-grade business application templates (CRM, SaaS, ecommerce) for Payload CMS into your project.",
+  "type": "module",
+  "bin": {
+    "create-payload-template": "./bin/index.js",
+    "payload-template": "./bin/index.js"
+  },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "test": "node ./bin/index.js --version"
+  },
+  "keywords": [
+    "payload", "payloadcms", "payload-cms", "payload-template",
+    "create-payload-app", "template", "starter", "boilerplate",
+    "scaffold", "cli", "nextjs", "typescript", "crm", "saas",
+    "ecommerce", "shadcn", "tailwindcss"
+  ],
+  "license": "MIT",
+  "author": "Builderframe Labs LLC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/builderframe-labs/payload-templates.git",
+    "directory": "packages/create-payload-template"
+  },
+  "homepage": "https://github.com/builderframe-labs/payload-templates#readme",
+  "bugs": { "url": "https://github.com/builderframe-labs/payload-templates/issues" },
+  "publishConfig": { "access": "public" }
+}

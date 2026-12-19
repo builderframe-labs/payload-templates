@@ -1,0 +1,18 @@
+{
+  "name": "payload-templates",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Production-grade business application templates for Payload CMS. You own the code.",
+  "packageManager": "pnpm@9.15.0",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "cli": "node packages/create-payload-template/bin/index.js"
+  },
+  "devDependencies": {
+    "turbo": "^2.3.0"
+  },
+  "license": "MIT"
+}

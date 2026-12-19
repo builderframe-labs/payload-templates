@@ -1,0 +1,7 @@
+{
+  "name": "@builderframe/payload-template-registry",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Registry schema and template index for payload-templates.",
+  "license": "MIT"
+}
