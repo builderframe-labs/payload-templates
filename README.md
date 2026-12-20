@@ -22,7 +22,7 @@ The installation model follows the approach popularised by shadcn/ui. The CLI co
 
 | Path | Purpose |
 |---|---|
-| `packages/create-payload-template` | The CLI, published to npm as `create-payload-template` |
+| `packages/cli` | The CLI, published to npm as `create-payload-template` |
 | `packages/registry` | Registry schema and the list of available templates |
 | `templates/` | Complete applications, starting with `crm` |
 | `modules/` | Reusable pieces such as authentication, data tables and notifications |

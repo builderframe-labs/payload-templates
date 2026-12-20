@@ -18,4 +18,4 @@ jobs:
       - run: pnpm install
       - run: pnpm -r --if-present run lint
       - run: pnpm -r --if-present run test
-      - run: node packages/create-payload-template/bin/index.js --version
+      - run: node packages/cli/bin/index.js --version
